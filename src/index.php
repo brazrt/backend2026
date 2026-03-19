@@ -1,5 +1,5 @@
 <h1>Back-End</h1>
 
-<?php
+<?php 
 
 phpinfo();
